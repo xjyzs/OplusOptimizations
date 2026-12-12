@@ -10,12 +10,12 @@ android {
     defaultConfig {
         applicationId = "com.xjyzs.oplusoptimizations"
         minSdk = 35
-        targetSdk = 36
-        versionCode = 2
-        versionName = "1.1"
+        targetSdk = 37
+        versionCode = 3
+        versionName = "1.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        androidResources. localeFilters+= listOf("zh")
+        androidResources.localeFilters+= listOf("zh")
     }
     signingConfigs {
         val hasSigningInfo = System.getenv("KEY_STORE_PASSWORD") != null &&

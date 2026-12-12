@@ -1,7 +1,7 @@
 [versions]
-agp = "9.3.1"
-kotlin = "2.3.0"
-collectionJvm = "1.5.0"
+agp = "9.5.3"
+kotlin = "2.5.0"
+collectionJvm = "1.7.0"
 [libraries]
 androidx-collection-jvm = { group = "androidx.collection", name = "collection-jvm", version.ref = "collectionJvm" }
 
