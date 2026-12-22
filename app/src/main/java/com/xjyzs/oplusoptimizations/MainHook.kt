@@ -1,6 +1,7 @@
 package com.xjyzs.oplusoptimizations
 
 import com.xjyzs.oplusoptimizations.hooks.hookAssistantKey
+import com.xjyzs.oplusoptimizations.hooks.hookClipboard
 import com.xjyzs.oplusoptimizations.hooks.hookFreeWindow
 import com.xjyzs.oplusoptimizations.hooks.hookGames
 import com.xjyzs.oplusoptimizations.hooks.hookPackageInstaller
@@ -17,15 +18,23 @@ class MainHook : IXposedHookLoadPackage {
                 hookFreeWindow(lpparam)
                 hookAssistantKey(lpparam)
             }
+
+            "com.android.systemui" -> {
+                hookClipboard(lpparam)
+            }
+
             "com.android.launcher" -> {
                 hookPinnedTaskbar(lpparam)
             }
+
             "com.android.packageinstaller" -> {
                 hookPackageInstaller()
             }
+
             "com.oplus.games" -> {
                 hookGames(lpparam)
             }
+
             "com.oplus.screenshot" -> {
                 hookScreenshot(lpparam)
             }
